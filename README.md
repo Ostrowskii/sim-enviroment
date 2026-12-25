@@ -1,7 +1,10 @@
-# Ecosystem Observer Prototype
+# Ecosystem Observer
 
-Single-player 2D ecosystem simulation built with **TypeScript + HTML5 Canvas + Vite**.
-The player starts as observer-only: no intervention, just watch the ecosystem evolve.
+A 2D ecosystem simulation in TypeScript and HTML5 Canvas. Plants, insects, fish, ducks and leopards compete for energy while you watch the balance change.
+
+**[See it running](https://ostrowskii.github.io/sim-enviroment/)** (interface in Portuguese)
+
+![Forest and lake with the animals, and the simulation panel](docs/screenshot.png)
 
 ## Install
 
@@ -17,13 +20,7 @@ npm run dev
 
 Then open the local URL shown by Vite.
 
-## GitHub Pages
-
-- This repo includes a workflow at `.github/workflows/deploy-pages.yml`.
-- Every push to `main` builds the app and deploys `dist` to GitHub Pages.
-- For this repository, `vite.config.ts` uses `base: "/sim-enviroment/"`.
-
-## Simulation Rules (MVP)
+## Simulation rules
 
 - World biomes:
   - Forest on the left
@@ -65,7 +62,6 @@ Then open the local URL shown by Vite.
 - `src/ui/`: debug/control panel logic
 - `src/utils/`: RNG and math utilities
 
-## Notes
+The energy model is documented in [docs/energy-balance.txt](docs/energy-balance.txt).
 
-- `vibinet` dependency is intentionally kept installed for future online work, but not used in this single-player prototype.
-- Energy model and balancing math are documented in `docs/energy-balance.txt`.
+bronze
